@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>body{margin:0}img{max-width:100%}</style>
+<title>About | Arimel Group</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230b1f5c%22/%3E%3Cpath%20d%3D%22M19%2043L32%2011l13%2032M24%2032h16%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M10%2054q11-8%2022%200t22%200%22%20fill%3D%22none%22%20stroke%3D%22%23f2b01e%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap">
+<style>
+/* Layout: full-width bands; big name over a tide line, then numbered nothing: services as three columns, work as wide rows */
+:root{--bg:#fbfdfc;--fg:#0c2b2f;--muted:#4d6a6d;--line:#c5dad7;--deep:#e2f1ee;--on-deep:#0c2b2f;--accent:#f2b01e;--accent-ink:#b23c1c;--mark:#ffe9a8;--mark-fg:#3d2f00;
+--display:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"Figtree",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#050808;--fg:#e8f3f1;--muted:#98b0b2;--line:#1e3236;--deep:#0b1b1e;--on-deep:#eef8f6;--accent-ink:#ff8f73;--mark:#5a4a12;--mark-fg:#ffeeb5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#050808;--fg:#e8f3f1;--muted:#98b0b2;--line:#1e3236;--deep:#0b1b1e;--on-deep:#eef8f6;--accent-ink:#ff8f73;--mark:#5a4a12;--mark-fg:#ffeeb5;color-scheme:dark}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:400 1.0625rem/1.65 var(--body)}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}
+h3{font-size:1.3rem;font-weight:500}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.fill{background:var(--mark);color:var(--mark-fg);border-radius:3px;padding:0 .25em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.top{background:var(--deep);color:var(--on-deep)}
+nav{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;align-items:center;padding-block:1.25rem}
+.brand{font:800 1.25rem var(--display);text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.brand svg{width:2rem;height:2rem}
+.mode{background:none;color:inherit;border:1px solid currentColor;border-radius:999px;padding:.35rem .9rem;font:600 .95rem var(--body);cursor:pointer}
+nav ul{display:flex;flex-wrap:wrap;gap:1.5rem;list-style:none;margin:0;padding:0}
+nav ul a{text-decoration:none}nav ul a:hover{text-decoration:underline}
+.hero{padding-block:clamp(2rem,6vw,4rem) 2rem;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:2.5rem;align-items:center}
+h1{font-size:clamp(4.2rem,14vw,9rem);font-weight:800;letter-spacing:-.03em;line-height:.9}
+h1 span{display:block;font-size:max(.3em,1.5rem);font-weight:500;letter-spacing:0;color:var(--accent-ink)}
+.hero p{font-size:1.25rem}
+.btn{justify-self:start;background:var(--accent);color:#26100a;font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;border:0;font-family:var(--body);font-size:1rem;cursor:pointer}
+.tide{display:block;width:100%;height:70px;color:var(--bg)}
+section{padding-block:clamp(3rem,7vw,5rem)}
+section+section{border-top:1px solid var(--line)}
+figure{margin:0;justify-self:center;width:100%;max-width:22rem;text-align:center}
+figure img{display:block;width:100%;height:auto;border-radius:16px}
+figcaption{margin-top:.9rem;font:800 1.4rem var(--display)}
+figcaption small{display:block;font:400 .95rem var(--body);color:var(--muted)}
+.empty{margin-top:2rem;border:2px dashed var(--line);border-radius:12px;padding:1.75rem;display:grid;gap:.6rem}
+.stack{display:grid;gap:1.1rem;min-width:0}
+.muted{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:2.25rem}
+.services div{border-top:4px solid var(--accent);padding-top:1rem;display:grid;gap:.6rem;align-content:start}
+.work{margin-top:2rem}
+.project{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2rem;padding-block:1.75rem;align-items:center}
+.project+.project{border-top:1px solid var(--line)}
+.shot{aspect-ratio:16/10;max-width:100%;background:var(--deep);color:var(--on-deep);border-radius:12px;display:grid;place-items:center;text-align:center;padding:1rem}
+.contact{background:var(--deep);color:var(--on-deep)}
+.contact .wrap{padding-block:clamp(3rem,7vw,5rem);display:grid;gap:1.25rem}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem 1.5rem;margin:0}
+dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+footer{font-size:.9rem;opacity:.8;margin-top:2rem}
+@media (max-width:720px){.hero,.services,.project{grid-template-columns:minmax(0,1fr)}}
+nav ul a[aria-current]{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:6px}
+.page-head{padding-block:clamp(2rem,6vw,3.5rem) .5rem}
+.page-head h1{font-size:clamp(2.4rem,7vw,4.5rem)}
+.foot{padding-block:2rem}.foot footer{margin:0}
+main{min-height:40vh}
+.social{display:flex;flex-wrap:wrap;gap:.75rem;list-style:none;margin:0;padding:0}
+.social a{display:grid;place-items:center;width:3rem;height:3rem;border:1px solid var(--line);border-radius:12px}
+.social svg{width:1.35rem;height:1.35rem}
+dt{display:flex;align-items:center;gap:.6rem;align-self:start}
+dt svg{width:1rem;height:1rem;color:var(--accent-ink)}
+.foot{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+.social a:hover{border-color:var(--accent)}
+.pic{position:relative;isolation:isolate;transition:transform .25s ease-out}
+.pic::before{content:"";position:absolute;inset:0;border:3px solid var(--accent);border-radius:16px;z-index:-1;transition:transform .35s ease}
+.clip{position:relative;overflow:hidden;border-radius:16px;transition:box-shadow .35s ease}
+.clip img{transition:transform .5s ease}
+.clip::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.35) 50%,transparent 60%);transform:translateX(-110%);pointer-events:none}
+.pic:hover,.pic.on{transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-8px)}
+.pic:hover::before,.pic.on::before{transform:translate(14px,14px)}
+.pic:hover .clip,.pic.on .clip{box-shadow:0 18px 36px rgba(0,0,0,.28)}
+.pic:hover img,.pic.on img{transform:scale(1.06)}
+.pic:hover .clip::after,.pic.on .clip::after{transform:translateX(110%);transition:transform .8s ease}
+@media (prefers-reduced-motion:reduce){.pic,.pic *,.pic::before,.pic *::after{transition:none!important}.pic:hover,.pic.on{transform:none}.pic:hover img,.pic.on img{transform:none}}
+.cards,.samples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin-top:1.75rem}
+.card{display:grid;gap:.6rem;text-decoration:none;align-content:start}
+.card span{color:var(--accent-ink);font-weight:600}
+.card .shot{transition:transform .25s ease}
+.card:hover .shot,.card:focus-visible .shot{transform:translateY(-6px)}
+.group{scroll-margin-top:1rem}
+.group+.group{margin-top:3.5rem;padding-top:3rem;border-top:1px solid var(--line)}
+.group>p{margin-top:.75rem}
+.shot{box-sizing:border-box}
+img[alt^="Web development"]{object-position:50% 75%}
+img.shot{display:block;width:100%;height:auto;padding:0;object-fit:cover}
+.banner{display:block;width:100%;max-width:28rem;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-top:1.5rem}
+@media (max-width:720px){.cards,.samples{grid-template-columns:minmax(0,1fr)}}
+:root{--bg:#f5f3ee;--fg:#0b1f5c;--muted:#4b5470;--line:#d8d3c6;--deep:#14296b;--on-deep:#ffffff;--accent:#f2b01e;--accent-ink:#855a00;--btn:#f2b01e;--btn-fg:#0b1f5c;--veil1:rgba(20,41,107,.74);--veil2:rgba(20,41,107,.42);--vf:brightness(1.5)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#04081a;--fg:#e9eeff;--muted:#a3afd6;--line:#2c4590;--deep:#0b1a4a;--on-deep:#ffffff;--accent:#f2b01e;--accent-ink:#ffc94a;--btn:#f2b01e;--btn-fg:#0b1f5c;--veil1:rgba(5,12,44,.7);--veil2:rgba(5,12,44,.25);--vf:none;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#04081a;--fg:#e9eeff;--muted:#a3afd6;--line:#2c4590;--deep:#0b1a4a;--on-deep:#ffffff;--accent:#f2b01e;--accent-ink:#ffc94a;--btn:#f2b01e;--btn-fg:#0b1f5c;--veil1:rgba(5,12,44,.7);--veil2:rgba(5,12,44,.25);--vf:none;color-scheme:dark}
+.btn{background:var(--btn);color:var(--btn-fg)}
+.has-video{position:relative;isolation:isolate;overflow:hidden;background:var(--deep)}
+.has-video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:var(--vf)}
+.has-video::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--veil1),var(--veil2))}
+.pause{display:block;margin:0 max(16px,env(safe-area-inset-right,0px)) 0 auto;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;font:600 .85rem var(--body);cursor:pointer}
+.mode{display:flex;gap:2px;padding:3px;border:1px solid currentColor;border-radius:999px;cursor:auto}
+.mode button{border:0;background:none;color:inherit;border-radius:999px;padding:.25rem .75rem;font:600 .95rem var(--body);cursor:pointer}
+.mode button[aria-pressed="true"]{background:var(--on-deep);color:var(--deep)}
+.note{margin-top:1.75rem;border-left:6px solid var(--accent);padding-left:1rem}
+.examples{display:grid;gap:2rem;margin-top:1.5rem;max-width:46rem}
+figure.ex{max-width:none;margin:0;text-align:left;justify-self:stretch}
+figure.ex img{border-radius:12px;border:1px solid var(--line)}
+figure.ex figcaption{font:400 .95rem var(--body);color:var(--muted)}
+h1 .grp{display:block;font-size:.5em;font-weight:800;color:inherit;line-height:1;margin:0;letter-spacing:-.01em}
+.bn{display:grid;line-height:1}
+.bn small{font:600 .72rem var(--body);letter-spacing:.32em;text-transform:uppercase;color:var(--accent-ink);margin-top:.2rem}
+.hero p.tagline{display:grid;font:800 clamp(2.1rem,4.6vw,3.2rem)/1.12 var(--display);border-left:6px solid var(--accent);padding-left:1rem}
+.tagline span:last-child{color:var(--accent-ink)}
+h1 span{font-size:max(.21em,1.05rem);line-height:1.35;margin-top:.8rem}
+.top,.contact{--muted:#d3dbf5;--accent-ink:#ffc94a;--line:#41599f}
+.card span{justify-self:start;background:var(--accent);color:#0b1f5c;border-radius:999px;padding:.35rem 1rem}
+</style>
+<script>try{var t=localStorage.getItem('arimel-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body>
+<div class="top">
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="index.html"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#0b1f5c"/><path d="M19 43L32 11l13 32M24 32h16" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 54q11-8 22 0t22 0" fill="none" stroke="#f2b01e" stroke-width="5" stroke-linecap="round"/></svg><span class="bn">Arimel<small>Group</small></span></a>
+    <ul><li><a href="about.html" aria-current="page">About</a></li><li><a href="services.html">Services</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="mode" role="group" aria-label="Colour mode"><button type="button" data-mode="light">☀ Light</button><button type="button" data-mode="dark">☾ Dark</button></div>
+  </nav>
+  <header class="wrap page-head"><h1>About me</h1></header>
+  <svg class="tide" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="none" stroke="#f2b01e" stroke-width="3" d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30"/>
+    <path fill="currentColor" d="M0 46 Q150 16 300 46 T600 46 T900 46 T1200 46 V70 H0Z"/>
+  </svg>
+</div>
+<main class="wrap">
+  <section>
+<div class="stack">
+      <p>I am Ariyo Emmanuel, founder of Arimel Group, based in Akure, Ondo State, Nigeria. My work is in digital skills: marketing, web development and cybersecurity.</p>
+      <p>I like bringing these together. A business needs a good website, people who can find it and accounts that are kept safe.</p>
+    <a class="btn" href="services.html">See what I do</a></div>
+  </section>
+</main>
+<div class="contact"><div class="wrap foot"><footer>© 2026 Arimel Group · Ariyo Emmanuel</footer><ul class="social"><li><a href="https://www.facebook.com/profile.php?id=61577336531907" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 320 512" aria-hidden="true" fill="currentColor"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg></a></li><li><a href="https://www.linkedin.com/in/emmanuel-ariyo-255151450/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a></li><li><a href="https://www.instagram.com/ariyo_emmanuell" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></li><li><a href="https://www.tiktok.com/@ariyoemmanuel100" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"/></svg></a></li><li><a href="https://about.me/emmanuelariyo" target="_blank" rel="noopener" aria-label="About.me" title="About.me"><svg viewBox="0 0 448 512" aria-hidden="true" fill="currentColor"><path d="M224 256A128 128 0 1 0 224 0a128 128 0 1 0 0 256zm-45.7 48C79.8 304 0 383.8 0 482.3C0 498.7 13.3 512 29.7 512l388.6 0c16.4 0 29.7-13.3 29.7-29.7C448 383.8 368.2 304 269.7 304l-91.4 0z"/></svg></a></li></ul></div></div>
+<script>
+(function(){
+  var root=document.documentElement,mq=window.matchMedia('(prefers-color-scheme: dark)'),bs=document.querySelectorAll('.mode button');
+  function now(){var t=root.getAttribute('data-theme');return t?t:(mq.matches?'dark':'light')}
+  function mark(){var n=now();bs.forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-mode')===n)})}
+  try{var s=localStorage.getItem('arimel-theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  bs.forEach(function(b){b.addEventListener('click',function(){var m=b.getAttribute('data-mode');root.setAttribute('data-theme',m);try{localStorage.setItem('arimel-theme',m)}catch(e){}mark()})});
+  new MutationObserver(mark).observe(root,{attributes:true,attributeFilter:['data-theme']});
+  mq.addEventListener('change',mark);mark();
+  window.addEventListener('pageshow',function(){try{var s=localStorage.getItem('arimel-theme');if(s)root.setAttribute('data-theme',s)}catch(e){}mark()});
+})();
+</script>
+</body>
+</html>
